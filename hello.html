@@ -1,3 +1,43 @@
+1. git
+
+Admin@DESKTOP-001 MINGW64 ~
+$ git config --global user.name "Vaibhavi Shete"
+
+Admin@DESKTOP-001 MINGW64 ~
+$ git config --global user.email "vaibhavi_shete_aiml@moderncoe.edu.in"
+
+Admin@DESKTOP-001 MINGW64 ~
+$ mkdir myproject
+
+Admin@DESKTOP-001 MINGW64 ~
+$ cd myproject
+Admin@DESKTOP-001 MINGW64 ~/myproject
+$ git init
+Initialized empty Git repository in C:/Users/Admin/myproject/.git/
+
+Admin@DESKTOP-001 MINGW64 ~/myproject (master)
+$ ls
+hello.html
+
+Admin@DESKTOP-001 MINGW64 ~/myproject (master)
+$ git add .
+
+Admin@DESKTOP-001 MINGW64 ~/myproject (master)
+$ git commit -m "Added hello.html file"
+[master (root-commit) 464262e] Added hello.html file
+ 1 file changed, 11 insertions(+)
+ create mode 100644 hello.html
+
+Admin@DESKTOP-001 MINGW64 ~/myproject (master)
+$ git branch -M main
+
+Admin@DESKTOP-001 MINGW64 ~/myproject (main)
+$ git remote add origin https://github.com/vcode-ctrl/myproject.git
+
+$ git push -u origin main
+
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -11,7 +51,7 @@
 </html>
 
 
-
+2. jquery
 <!DOCTYPE html>
 <html>
 <head>
@@ -92,11 +132,7 @@
 
 
 
-
-
-
-
-
+3. ajax
 
 <!DOCTYPE html>
 <html>
@@ -165,5 +201,114 @@
     output += "</ul>";
     document.getElementById("userList").innerHTML = output;
   </script>
+</body>
+</html>
+
+
+4. responsive 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Dashboard</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-wrap: wrap;
+    }
+    .sidebar {
+      width: 220px;
+      background-color: #343a40;
+      color: white;
+      flex-shrink: 0;
+      padding-top: 20px;
+    }
+    .sidebar a {
+      color: white;
+      text-decoration: none;
+      display: block;
+      padding: 10px 20px;
+    }
+    .sidebar a:hover {
+      background-color: #495057;
+    }
+    .content {
+      flex-grow: 1;
+      padding: 20px;
+    }
+    .card {
+      margin-bottom: 20px;
+    }
+    @media(max-width:768px){
+      .sidebar {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h3 class="text-center">Dashboard</h3>
+    <a href="#">Home</a>
+    <a href="#">Orders</a>
+    <a href="#">Products</a>
+    <a href="#">Students</a>
+    <a href="#">Exams</a>
+    <a href="#">Settings</a>
+  </div>
+
+  <!-- Content -->
+  <div class="content">
+    <h2 class="mb-4">Admin Dashboard</h2>
+
+    <div class="row">
+      <div class="col-md-3 col-sm-6">
+        <div class="card text-white bg-primary text-center">
+          <div class="card-body">
+            <h5 class="card-title">Users</h5>
+            <p class="card-text fs-3">120</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 col-sm-6">
+        <div class="card text-white bg-success text-center">
+          <div class="card-body">
+            <h5 class="card-title">Orders</h5>
+            <p class="card-text fs-3">80</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 col-sm-6">
+        <div class="card text-white bg-warning text-center">
+          <div class="card-body">
+            <h5 class="card-title">Courses</h5>
+            <p class="card-text fs-3">15</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 col-sm-6">
+        <div class="card text-white bg-danger text-center">
+          <div class="card-body">
+            <h5 class="card-title">Exams</h5>
+            <p class="card-text fs-3">5</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">Recent Activity</h5>
+        <p class="card-text">Add tables, charts, or recent logs here.</p>
+      </div>
+    </div>
+  </div>
+
 </body>
 </html>
