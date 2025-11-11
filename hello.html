@@ -85,3 +85,85 @@
 
 </body>
 </html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>User Registration</title>
+</head>
+<body>
+  <h2>User Registration</h2>
+
+  <form id="regForm">
+    <input type="text" id="name" placeholder="Enter Name" required><br><br>
+    <input type="email" id="email" placeholder="Enter Email" required><br><br>
+    <input type="password" id="password" placeholder="Enter Password" required><br><br>
+    <button type="submit">Register</button>
+  </form>
+
+  <script>
+    document.getElementById("regForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      let user = {
+        name: document.getElementById("name").value,
+        email: document.getElementById("email").value,
+        password: document.getElementById("password").value
+      };
+
+      // ✅ Store data in localStorage
+      let users = JSON.parse(localStorage.getItem("users")) || [];
+      users.push(user);
+      localStorage.setItem("users", JSON.stringify(users));
+
+      // ✅ Send data using AJAX POST
+      let xhr = new XMLHttpRequest();
+      xhr.open("POST", "data.json", true);
+      xhr.setRequestHeader("Content-Type", "application/json");
+      xhr.onreadystatechange = function () {
+        if (xhr.readyState === 4 && xhr.status === 200) {
+          alert("User Registered Successfully!");
+          window.location.href = "list.html"; // redirect to new page
+        }
+      };
+      xhr.send(JSON.stringify(user));
+    });
+  </script>
+</body>
+</html>
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registered Users</title>
+</head>
+<body>
+  <h2>Registered Users List</h2>
+  <div id="userList"></div>
+
+  <script>
+    let users = JSON.parse(localStorage.getItem("users")) || [];
+    let output = "<ul>";
+    users.forEach(u => {
+      output += `<li><b>${u.name}</b> - ${u.email}</li>`;
+    });
+    output += "</ul>";
+    document.getElementById("userList").innerHTML = output;
+  </script>
+</body>
+</html>
