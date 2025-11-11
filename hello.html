@@ -9,3 +9,79 @@
     hello world
 </body>
 </html>
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Mobile Website</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ✅ Import jQuery Core and jQuery Mobile -->
+  <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+  <script src="https://code.jquery.com/jquery-1.11.3.min.js"></script>
+  <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+</head>
+
+<body>
+
+  <!-- 🏠 Home Page -->
+  <div data-role="page" id="home">
+    <div data-role="header">
+      <h1>Welcome</h1>
+    </div>
+
+    <div data-role="content">
+      <p>This is a simple mobile-friendly website built with <b>jQuery Mobile</b>.</p>
+      <a href="#about" data-role="button" data-theme="b">About</a>
+      <a href="#contact" data-role="button" data-theme="b">Contact</a>
+    </div>
+
+    <div data-role="footer">
+      <h4>© 2025 Vaibhavi Shete</h4>
+    </div>
+  </div>
+
+  <!-- ℹ️ About Page -->
+  <div data-role="page" id="about">
+    <div data-role="header">
+      <a href="#home" data-icon="back">Back</a>
+      <h1>About</h1>
+    </div>
+
+    <div data-role="content">
+      <p>This mobile website demonstrates jQuery Mobile’s page navigation and design features.</p>
+    </div>
+
+    <div data-role="footer">
+      <h4>Made by Vaibhavi</h4>
+    </div>
+  </div>
+
+  <!-- 📞 Contact Page -->
+  <div data-role="page" id="contact">
+    <div data-role="header">
+      <a href="#home" data-icon="back">Back</a>
+      <h1>Contact</h1>
+    </div>
+
+    <div data-role="content">
+      <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="Your Name">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="Your Email">
+
+        <button type="submit" data-role="button" data-theme="b">Submit</button>
+      </form>
+    </div>
+
+    <div data-role="footer">
+      <h4>Thank You!</h4>
+    </div>
+  </div>
+
+</body>
+</html>
